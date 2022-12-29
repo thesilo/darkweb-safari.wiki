@@ -33,8 +33,22 @@ Suggested tools, that are nice to have but in no way mandatory.
 
 ### Hypervisors
 [Virtualbox](https://www.virtualbox.org/wiki/Downloads)
+[QEMU (a better choice if you are using a Linux host)](https://www.qemu.org/)
 
-### Security focused
+### Security focused OS
+Operation Systems build with security and privacy as focus
+
+#### Tails
+Tails is a portable operating system that protects against surveillance and censorship.
+[Get Tails here](https://tails.boum.org/)
+
+#### Whonix
+Whonix, an operating system you can run in a virtual machine to maximize your online anonymity; it’s ideal for maintaining a secret identity.
+[Get Whonix](https://www.whonix.org/)
+
+#### Qubes OS
+For those willing to put in the effort, Qubes is more secure than almost any other operating system available today.
+[Get Qubes OS](https://www.qubes-os.org/)
 
 ### Privacy tools
 
