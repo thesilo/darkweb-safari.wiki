@@ -18,7 +18,6 @@ Sells ID papers -incl danish, swedish and norwegian
 
 http://endtovmbc5vokdpnxrhajcwgkfbkfz4wbyhbj6ueisai4prtvencheyd.onion/
 
-
 ### Free Republic
 Covid documents, drivers license, passports
 
@@ -36,6 +35,10 @@ http://7wsvq2aw5ypduujgcn2zauq7sor2kqrqidguwwtersivfa6xcmdtaayd.onion/
 
 
 ## Drugs & pharma
+
+### Bitpharma
+Sells all kinds of drugs
+http://7bw24ll47y7aohhkrfdq2wydg3zvuecvjo63muycjzlbaqlihuogqvyd.onion/
 
 ### Got milk online pharmacy
 http://jsonnrmphegwinvzyjxdrt2ss7d3mzq6v537i6mhg5ys4qbjww7orcad.onion/
