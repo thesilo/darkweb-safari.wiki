@@ -1,8 +1,8 @@
-# Welcome to the darkwebsafari wiki!
+Welcome to the darkwebsafari wiki!
 
 
-# Agenda
-## OPSEC
+## Agenda
+### OPSEC
 
 ### What is the darkweb
 What is it
@@ -37,6 +37,9 @@ http://7wsvq2aw5ypduujgcn2zauq7sor2kqrqidguwwtersivfa6xcmdtaayd.onion/
 
 ## Drugs & pharma
 
+### Amsterdam market
+http://amster7eb42jwbx6umy7gs4migxnu5vjp5b5t5wbdtmqv2yhx3zsb7id.onion/?
+
 ### Bitpharma
 Sells all kinds of drugs
 http://7bw24ll47y7aohhkrfdq2wydg3zvuecvjo63muycjzlbaqlihuogqvyd.onion/
@@ -46,7 +49,7 @@ http://jsonnrmphegwinvzyjxdrt2ss7d3mzq6v537i6mhg5ys4qbjww7orcad.onion/
 
 ## Cybercrime & Fraud
 
-### Carding
+### Carding & fraud
 
 #### American crew
 http://deepmarli2lyewdfmx62ym2suhg32elt7rpnra2bgdg26qms7hqyecyd.onion/american-crew
@@ -60,16 +63,18 @@ http://deepmarli2lyewdfmx62ym2suhg32elt7rpnra2bgdg26qms7hqyecyd.onion/b2b-cards
 #### CREAM
 http://deepmarli2lyewdfmx62ym2suhg32elt7rpnra2bgdg26qms7hqyecyd.onion/c-r-e-a-m
 
+#### Fraud land
+http://fraudlgedkoes7ffishrtex5eocobqtjrvuq2u3ckx54xlhfktwawvid.onion/
 
 ### Ransomware as a Service
 ### Ransomware leak sites
+### DDoS attacks
 
 ### Social media hacking
 
 http://hackingaipl2wdgtwdpqs2wxgq5wu2ce2nz5zr66onnndkgtxxf2gbqd.onion/step-one.php
 
-### Fraud land
-http://fraudlgedkoes7ffishrtex5eocobqtjrvuq2u3ckx54xlhfktwawvid.onion/
+
 
 # Suggested packing list - things to bring on the safari
 
