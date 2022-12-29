@@ -25,8 +25,17 @@ Disposable cloud based workspace ideel for OSINT, research and dark web search.
 #### VPN - Virtual private network
 Below is list of good VPN providers
 
+##### Proton VPN
+Privacy focused VPN with 1.700 exit nodes in 60 countries.
+Privacy but highly recommended by ie Michael Bazzell
+[ProtonVPN](https://protonvpn.com/)
+
 ##### Private internet access
-Privacy focused VPN with large no. points of precense and ips across the globe
+Privacy focused VPN with large no. points of presence and ips across the globe
 [Private internet access](https://www.privateinternetaccess.com)
+
+##### Express VPN
+Widely considered to be the best and most popular VPN provider
+[Express VPN](https://www.expressvpn.com/)
 
 
