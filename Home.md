@@ -13,19 +13,27 @@ Why is it relevant to us?
 
 ## Identity papers
 
+### Onion identies
+Sells ID papers -incl danish, swedish and norwegian
+
+http://endtovmbc5vokdpnxrhajcwgkfbkfz4wbyhbj6ueisai4prtvencheyd.onion/
+
+
 ### Free Republic
 Covid documents, drivers license, passports
 
 http://deepmarli2lyewdfmx62ym2suhg32elt7rpnra2bgdg26qms7hqyecyd.onion/free-republic
-
 
 ### General documents center
 Covid documents, drivers license, passports, education documents
 
 http://gdct2ac6gse24ss4hy7w6bdjdr4mcisfgtduldfcsjrzs2k74ebnthyd.onion/
 
+### USfakeIDs
+http://7wsvq2aw5ypduujgcn2zauq7sor2kqrqidguwwtersivfa6xcmdtaayd.onion/
 
 ## Illegal services
+
 
 ## Drugs & pharma
 
