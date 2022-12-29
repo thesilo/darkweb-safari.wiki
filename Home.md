@@ -128,9 +128,17 @@ http://deepmarli2lyewdfmx62ym2suhg32elt7rpnra2bgdg26qms7hqyecyd.onion/
 ##### Kingdom market (reg required)
 http://kingdomm7v6yed55o2rbspvs4exn5bzfxdizqaav27tw6gw4zc65vdad.onion/?ref=453967200e1a3da44c065d694e98a58b
 
+### Directories
+
+#### Fresh Onion
+http://3gl3ycevdxx5k5nx6gorovqdbm4wc64pshmuqekeb6an3cukyzpot6id.onion/
+
+
 #### Trust wiki
 Yahoo type webpage - warns of scam site
 http://wiki6dtqpuvwtc5hopuj33eeavwa6sik7sy57cor35chkx5nrbmmolqd.onion/
+
+
 
 ### Links
 darknetmarkets.com
