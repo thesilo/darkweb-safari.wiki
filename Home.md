@@ -1,7 +1,22 @@
 # Welcome to the darkwebsafari wiki!
 
 
+# OPSEC
 
+# What is the darkweb
+What is it
+What set the clear-web, deepweb and darkweb apart
+Why is it relevant to us?
+
+
+# Route
+
+## Identity papers
+## Illegal services
+## Drugs
+## Cybercrime
+### Ransomware as a Service
+### Ransomware leak sites
 
 
 # Suggested packing list - things to bring on the safari
@@ -9,10 +24,17 @@
 ## Need to haves
 
 ### Tor Browser
+Tools tools necessary for our darkweb safari
+
 [The Tor Browser](https://www.torproject.org/download/)
 
 ## Nice to haves
 Suggested tools, that are nice to have but in no way mandatory.
+
+### Hypervisors
+[Virtualbox](https://www.virtualbox.org/wiki/Downloads)
+
+### Security focused
 
 ### Privacy tools
 
@@ -38,4 +60,5 @@ Privacy focused VPN with large no. points of presence and ips across the globe
 Widely considered to be the best and most popular VPN provider
 [Express VPN](https://www.expressvpn.com/)
 
+# Supporting stuff
 
