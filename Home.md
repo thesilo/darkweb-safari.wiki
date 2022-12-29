@@ -12,7 +12,7 @@
 [The Tor Browser](https://www.torproject.org/download/)
 
 ## Nice to haves
-Below is some suggested tools that are nice to have, but not mandatory
+Suggested tools, that are nice to have but in no way mandatory.
 
 ### Privacy tools
 
