@@ -129,7 +129,7 @@ http://deepmarli2lyewdfmx62ym2suhg32elt7rpnra2bgdg26qms7hqyecyd.onion/
 http://kingdomm7v6yed55o2rbspvs4exn5bzfxdizqaav27tw6gw4zc65vdad.onion/?ref=453967200e1a3da44c065d694e98a58b
 
 #### Trust wiki
-Marketplace for everything
+Yahoo type webpage - warns of scam site
 http://wiki6dtqpuvwtc5hopuj33eeavwa6sik7sy57cor35chkx5nrbmmolqd.onion/
 
 ### Links
