@@ -14,4 +14,4 @@ Privacy focused VPN with large no. points of precense and ips across the globe
 
 ### Kasm disposable cloud workspace
 
-Disposable cloud based workspace ideel for OSINT, research and darkweb search.
+Disposable cloud based workspace ideel for OSINT, research and dark web search.
