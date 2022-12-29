@@ -149,9 +149,13 @@ http://t3g5mz7kgivhgzua64vxmu7ieyyoyzgd423itqjortjhh64lcvspyayd.onion/
 #### Fresh Onion
 http://3gl3ycevdxx5k5nx6gorovqdbm4wc64pshmuqekeb6an3cukyzpot6id.onion/
 
+#### The hidden wiki
+
+http://zqktlwiuavvvqqt4ybvgvi7tyo4hjl5xgfuvpdf6otjiycgwqbym2qad.onion/wiki/Main_Page
 
 #### Trust wiki
 Yahoo type webpage - warns of scam site
+
 http://wiki6dtqpuvwtc5hopuj33eeavwa6sik7sy57cor35chkx5nrbmmolqd.onion/
 
 
