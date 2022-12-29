@@ -69,6 +69,9 @@ http://fraudlgedkoes7ffishrtex5eocobqtjrvuq2u3ckx54xlhfktwawvid.onion/
 ### Ransomware as a Service markets
 ### Ransomware leak sites
 
+#### Bl@cktor (minor actor)
+http://bl4cktorpms2gybrcyt52aakcxt6yn37byb65uama5cimhifcscnqkid.onion
+
 #### Babuk group leak site
 http://nq4zyac4ukl4tykmidbzgdlvaboqeqsemkp4t35bzvjeve6zm2lqcjid.onion/
 
