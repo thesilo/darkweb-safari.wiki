@@ -130,6 +130,9 @@ http://kingdomm7v6yed55o2rbspvs4exn5bzfxdizqaav27tw6gw4zc65vdad.onion/?ref=45396
 
 ### Directories
 
+#### Deep link dump
+http://t3g5mz7kgivhgzua64vxmu7ieyyoyzgd423itqjortjhh64lcvspyayd.onion/
+
 #### Fresh Onion
 http://3gl3ycevdxx5k5nx6gorovqdbm4wc64pshmuqekeb6an3cukyzpot6id.onion/
 
