@@ -13,19 +13,42 @@ Why is it relevant to us?
 
 ## Identity papers
 
-### General documents center
+### Free Republic
 Covid documents, drivers license, passports
+
+http://deepmarli2lyewdfmx62ym2suhg32elt7rpnra2bgdg26qms7hqyecyd.onion/free-republic
+
+
+### General documents center
+Covid documents, drivers license, passports, education documents
 
 http://gdct2ac6gse24ss4hy7w6bdjdr4mcisfgtduldfcsjrzs2k74ebnthyd.onion/
 
 
 ## Illegal services
+
 ## Drugs & pharma
 
 ### Got milk online pharmacy
 http://jsonnrmphegwinvzyjxdrt2ss7d3mzq6v537i6mhg5ys4qbjww7orcad.onion/
 
 ## Cybercrime
+
+### Carding
+
+#### American crew
+http://deepmarli2lyewdfmx62ym2suhg32elt7rpnra2bgdg26qms7hqyecyd.onion/american-crew
+
+#### B2B
+Wholesale AMEX card supplier prepaid cards in bulk.
+B2B delivers cards with high balance and customer extract € into cash
+
+http://deepmarli2lyewdfmx62ym2suhg32elt7rpnra2bgdg26qms7hqyecyd.onion/b2b-cards
+
+#### CREAM
+http://deepmarli2lyewdfmx62ym2suhg32elt7rpnra2bgdg26qms7hqyecyd.onion/c-r-e-a-m
+
+
 ### Ransomware as a Service
 ### Ransomware leak sites
 
