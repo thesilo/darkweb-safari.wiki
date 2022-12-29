@@ -72,6 +72,9 @@ http://fraudlgedkoes7ffishrtex5eocobqtjrvuq2u3ckx54xlhfktwawvid.onion/
 #### Avoslocker leak
 http://avosqxh72b5ia23dl5fgwcpndkctuzqvh2iefk5imp3pi5gfhel5klad.onion/
 
+#### Black basta
+http://stniiomyjliimcgkvdszvgen3eaaoz55hreqqx6o77yvmpwt7gklffqd.onion/
+
 #### Bl@cktor (minor actor)
 http://bl4cktorpms2gybrcyt52aakcxt6yn37byb65uama5cimhifcscnqkid.onion
 
@@ -89,6 +92,9 @@ http://bl4cktorpms2gybrcyt52aakcxt6yn37byb65uama5cimhifcscnqkid.onion
 
 #### Vice Society (VSOP)
 http://mrdxtxy6vqeqbmb4rvbvueh2kukb3e3mhu3wdothqn7242gztxyzycid.onion/
+
+#### Quantum group
+http://quantum445bh3gzuyilxdzs5xdepf3b7lkcupswvkryf3n7hgzpxebid.onion/ 
 
 ### DDoS attacks
 
@@ -209,3 +215,6 @@ thedeepdark.net
 thehiddenwiki.online
 
 thehiddenwiki.click
+
+https://github.com/fastfire/deepdarkCTI/blob/main/ransomware_gang.md
+
