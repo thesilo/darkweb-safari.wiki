@@ -227,4 +227,5 @@ thehiddenwiki.online
 thehiddenwiki.click
 
 https://github.com/fastfire/deepdarkCTI/blob/main/ransomware_gang.md
+https://www.ransom-db.com
 
