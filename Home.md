@@ -66,8 +66,17 @@ http://deepmarli2lyewdfmx62ym2suhg32elt7rpnra2bgdg26qms7hqyecyd.onion/c-r-e-a-m
 #### Fraud land
 http://fraudlgedkoes7ffishrtex5eocobqtjrvuq2u3ckx54xlhfktwawvid.onion/
 
-### Ransomware as a Service
+### Ransomware as a Service markets
 ### Ransomware leak sites
+
+#### Cuba group
+
+http://cuba4ikm4jakjgmkezytyawtdgr2xymvy6nvzgw5cglswg3si76icnqd.onion/company/2networkit
+
+### Ransomware groups
+#### Cuba TA group
+http://cuba4ikm4jakjgmkezytyawtdgr2xymvy6nvzgw5cglswg3si76icnqd.onion/
+
 ### DDoS attacks
 
 ### Social media hacking
@@ -164,7 +173,8 @@ Yahoo type webpage - warns of scam site
 
 http://wiki6dtqpuvwtc5hopuj33eeavwa6sik7sy57cor35chkx5nrbmmolqd.onion/
 
-
+#### Ransomware groups wiki
+http://ransomwr3tsydeii4q43vazm7wofla5ujdajquitomtd47cxjtfgwyyd.onion/
 
 ### Links
 darknetmarkets.com
