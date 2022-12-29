@@ -33,10 +33,11 @@ Suggested tools, that are nice to have but in no way mandatory.
 
 ### Hypervisors
 [Virtualbox](https://www.virtualbox.org/wiki/Downloads)
+
 [QEMU (a better choice if you are using a Linux host)](https://www.qemu.org/)
 
 ### Security focused OS
-Operation Systems build with security and privacy as focus
+Operating Systems build with security and privacy as focus
 
 #### Tails
 Tails is a portable operating system that protects against surveillance and censorship.
@@ -74,5 +75,30 @@ Privacy focused VPN with large no. points of presence and ips across the globe
 Widely considered to be the best and most popular VPN provider
 [Express VPN](https://www.expressvpn.com/)
 
-# Supporting stuff
+# Supporting stuff and links
+https://darknetone.com/a-complete-guide-to-kingdom-market/
+https://dark.link/kingdom-dark-net-market-alternative-links/
+https://dark.link/
 
+
+http://kingdomm7v6yed55o2rbspvs4exn5bzfxdizqaav27tw6gw4zc65vdad.onion/?ref=453967200e1a3da44c065d694e98a58b
+
+darknetmarkets.com
+
+oniondir.org
+
+https://darknetone.com/a-complete-guide-to-kingdom-market/
+
+darkweblink.com
+
+darkdotnet.com
+
+bestdeepweb.com
+
+torhidden.wiki
+
+thedeepdark.net
+
+thehiddenwiki.online
+
+thehiddenwiki.click
