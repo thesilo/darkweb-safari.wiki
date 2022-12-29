@@ -69,9 +69,14 @@ http://fraudlgedkoes7ffishrtex5eocobqtjrvuq2u3ckx54xlhfktwawvid.onion/
 ### Ransomware as a Service markets
 ### Ransomware leak sites
 
-#### Cuba group
+#### Babuk group leak site
+http://nq4zyac4ukl4tykmidbzgdlvaboqeqsemkp4t35bzvjeve6zm2lqcjid.onion/
 
-http://cuba4ikm4jakjgmkezytyawtdgr2xymvy6nvzgw5cglswg3si76icnqd.onion/company/2networkit
+#### Cuba group
+http://cuba4ikm4jakjgmkezytyawtdgr2xymvy6nvzgw5cglswg3si76icnqd.onion/
+
+#### Lockbit (might not work)
+http://lockbitapt2yfbt7lchxejug47kmqvqqxvvjpqkmevv4l3azl3gy6pyd.onion/
 
 ### Ransomware groups
 #### Cuba TA group
