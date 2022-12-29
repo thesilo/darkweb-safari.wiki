@@ -1,15 +1,16 @@
 # Welcome to the darkwebsafari wiki!
 
 
-# OPSEC
+# Agenda
+## OPSEC
 
-# What is the darkweb
+### What is the darkweb
 What is it
 What set the clear-web, deepweb and darkweb apart
 Why is it relevant to us?
 
 
-# Route
+# Safari Route
 
 ## Identity papers
 
