@@ -32,7 +32,7 @@ http://gdct2ac6gse24ss4hy7w6bdjdr4mcisfgtduldfcsjrzs2k74ebnthyd.onion/
 ### Got milk online pharmacy
 http://jsonnrmphegwinvzyjxdrt2ss7d3mzq6v537i6mhg5ys4qbjww7orcad.onion/
 
-## Cybercrime
+## Cybercrime & Fraud
 
 ### Carding
 
@@ -56,6 +56,8 @@ http://deepmarli2lyewdfmx62ym2suhg32elt7rpnra2bgdg26qms7hqyecyd.onion/c-r-e-a-m
 
 http://hackingaipl2wdgtwdpqs2wxgq5wu2ce2nz5zr66onnndkgtxxf2gbqd.onion/step-one.php
 
+### Fraud land
+http://fraudlgedkoes7ffishrtex5eocobqtjrvuq2u3ckx54xlhfktwawvid.onion/
 
 # Suggested packing list - things to bring on the safari
 
