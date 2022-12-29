@@ -12,6 +12,13 @@ Why is it relevant to us?
 # Route
 
 ## Identity papers
+
+### General documents center
+Covid documents, drivers license, passports
+
+http://gdct2ac6gse24ss4hy7w6bdjdr4mcisfgtduldfcsjrzs2k74ebnthyd.onion/
+
+
 ## Illegal services
 ## Drugs & pharma
 
