@@ -69,6 +69,9 @@ http://fraudlgedkoes7ffishrtex5eocobqtjrvuq2u3ckx54xlhfktwawvid.onion/
 ### Ransomware as a Service markets
 ### Ransomware leak sites
 
+#### Avoslocker leak
+http://avosqxh72b5ia23dl5fgwcpndkctuzqvh2iefk5imp3pi5gfhel5klad.onion/
+
 #### Bl@cktor (minor actor)
 http://bl4cktorpms2gybrcyt52aakcxt6yn37byb65uama5cimhifcscnqkid.onion
 
