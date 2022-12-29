@@ -80,7 +80,7 @@ https://darknetone.com/a-complete-guide-to-kingdom-market/
 https://dark.link/kingdom-dark-net-market-alternative-links/
 https://dark.link/
 
-
+##### Kingdom market (reg required)
 http://kingdomm7v6yed55o2rbspvs4exn5bzfxdizqaav27tw6gw4zc65vdad.onion/?ref=453967200e1a3da44c065d694e98a58b
 
 darknetmarkets.com
