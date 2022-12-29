@@ -70,7 +70,10 @@ http://deepmarli2lyewdfmx62ym2suhg32elt7rpnra2bgdg26qms7hqyecyd.onion/c-r-e-a-m
 #### Fraud land
 http://fraudlgedkoes7ffishrtex5eocobqtjrvuq2u3ckx54xlhfktwawvid.onion/
 
-### Ransomware as a Service markets
+### Ransomware as a Service
+
+http://aby6efzmp7jzbwgidgqc6ghxi2vwpo6d7eaood5xuoxutrfofsmzcjqd.onion/product/custom-made-ransomware/
+
 ### Ransomware leak sites
 
 #### Avoslocker leak
