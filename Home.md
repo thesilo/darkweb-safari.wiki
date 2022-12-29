@@ -8,9 +8,11 @@
 
 ## Need to haves
 
+### Tor Browser
+[The Tor Browser](https://www.torproject.org/download/)
 
 ## Nice to haves
-Below is list of tools that are nice but not mandatory to have.
+Below is some suggested tools that are nice to have, but not mandatory
 
 ### Privacy tools
 
