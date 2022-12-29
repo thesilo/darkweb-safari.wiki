@@ -52,6 +52,10 @@ http://deepmarli2lyewdfmx62ym2suhg32elt7rpnra2bgdg26qms7hqyecyd.onion/c-r-e-a-m
 ### Ransomware as a Service
 ### Ransomware leak sites
 
+### Social media hacking
+
+http://hackingaipl2wdgtwdpqs2wxgq5wu2ce2nz5zr66onnndkgtxxf2gbqd.onion/step-one.php
+
 
 # Suggested packing list - things to bring on the safari
 
