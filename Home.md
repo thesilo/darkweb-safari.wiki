@@ -34,6 +34,10 @@ http://7wsvq2aw5ypduujgcn2zauq7sor2kqrqidguwwtersivfa6xcmdtaayd.onion/
 
 ## Illegal services
 
+### Cardskimming tools
+
+http://aby6efzmp7jzbwgidgqc6ghxi2vwpo6d7eaood5xuoxutrfofsmzcjqd.onion/product/zcs160-multi-functional-credit-card-reader-writer/
+
 
 ## Drugs & pharma
 
@@ -74,6 +78,9 @@ http://avosqxh72b5ia23dl5fgwcpndkctuzqvh2iefk5imp3pi5gfhel5klad.onion/
 
 #### Black basta
 http://stniiomyjliimcgkvdszvgen3eaaoz55hreqqx6o77yvmpwt7gklffqd.onion/
+
+Black basta support 
+https://aazsbsgya565vlu2c6bzy6yfiebkcbtvvcytvolt33s77xypi7nypxyd.onion/
 
 #### Bl@cktor (minor actor)
 http://bl4cktorpms2gybrcyt52aakcxt6yn37byb65uama5cimhifcscnqkid.onion
