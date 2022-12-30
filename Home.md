@@ -72,6 +72,10 @@ http://fraudlgedkoes7ffishrtex5eocobqtjrvuq2u3ckx54xlhfktwawvid.onion/
 
 ### Ransomware as a Service
 
+#### Avoslocker partnership site
+http://avosqxh72b5ia23dl5fgwcpndkctuzqvh2iefk5imp3pi5gfhel5klad.onion/partnership
+
+
 http://aby6efzmp7jzbwgidgqc6ghxi2vwpo6d7eaood5xuoxutrfofsmzcjqd.onion/product/custom-made-ransomware/
 
 ### Ransomware leak sites
